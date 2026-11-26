@@ -6,7 +6,7 @@
 
 ## Pilot release and field handoff
 
-**All 13 tasks are on hold pending pilot review.** The modeled camera footprint can extend across the outer ranch boundary on every sortie. Confirm imaging permission, current airspace and Worrell traffic, or revise the affected routes. The pilot may approve, change or reject each task. [Flight safety audit](./astra-audit.md) · [Return-path and weather review](./return-and-weather-review.md)
+**All 13 tasks are on hold pending pilot review.** The modeled camera footprint can extend across the outer ranch boundary on every sortie. Confirm imaging permission, current airspace and Worrell traffic, or revise the affected routes. The pilot may approve, change or reject each task. [Return-path and weather review](./return-and-weather-review.md)
 
 **Controller preparation.** Recreate the numbered pins in DJI Fly on the controller or phone that will fly the mission. If the task already exists on that device, compare its saved pins, heights and actions with the cards. The controller model and installed task still need confirmation. Use the KML as a visual reference. [DJI waypoint documentation](https://support.dji.com/help/content?customId=en-us03400007343&lang=en&re=US&spaceId=34)
 
