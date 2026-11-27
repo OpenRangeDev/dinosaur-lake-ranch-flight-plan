@@ -1,4 +1,6 @@
 {
+  "revision": "3.0",
+  "status": "HOLD",
   "aircraft": "DJI Air 3S",
   "controller": null,
   "app": "DJI Fly",
@@ -690,1020 +692,40 @@
   "coverage_percent": 94.04,
   "sorties": [
     {
-      "id": "E-10",
+      "id": "S1",
       "home_lon_lat": [
-        -98.0697536,
-        31.1954468
+        -98.085,
+        31.1932863
       ],
-      "home_ground_m": 314.3,
-      "sweep_degrees_ccw_from_east": 20,
-      "passes": 6,
-      "route_m": 5774,
-      "estimated_minutes": 15.03,
-      "maximum_home_radius_m": 457,
+      "home_ground_m": 300.1,
+      "passes": 13,
+      "ideal_level_return_max_agl_m": 106.84,
+      "route_m": 5819,
+      "estimated_minutes": 16.98,
+      "maximum_home_radius_m": 481,
       "waypoints": [
         {
           "number": 1,
-          "lat": 31.1954468,
-          "lon": -98.0697536,
+          "lat": 31.1932863,
+          "lon": -98.085,
           "relative_m": 100,
-          "ground_m": 314.3,
+          "ground_m": 300.1,
           "action": "none"
         },
         {
           "number": 2,
-          "lat": 31.19428,
-          "lon": -98.0706998,
-          "relative_m": 101,
-          "ground_m": 315.0,
-          "action": "none"
-        },
-        {
-          "number": 3,
-          "lat": 31.1921216,
-          "lon": -98.0724501,
-          "relative_m": 93,
-          "ground_m": 306.9,
-          "action": "startRecord"
-        },
-        {
-          "number": 4,
-          "lat": 31.1923135,
-          "lon": -98.0718204,
-          "relative_m": 92,
-          "ground_m": 306.2,
-          "action": "none"
-        },
-        {
-          "number": 5,
-          "lat": 31.193393,
-          "lon": -98.0682779,
-          "relative_m": 119,
-          "ground_m": 333.8,
-          "action": "none"
-        },
-        {
-          "number": 6,
-          "lat": 31.1943044,
-          "lon": -98.0652864,
-          "relative_m": 119,
-          "ground_m": 333.7,
-          "action": "none"
-        },
-        {
-          "number": 7,
-          "lat": 31.1951886,
-          "lon": -98.0656713,
-          "relative_m": 121,
-          "ground_m": 335.8,
-          "action": "none"
-        },
-        {
-          "number": 8,
-          "lat": 31.1940852,
-          "lon": -98.0692926,
-          "relative_m": 109,
-          "ground_m": 323.2,
-          "action": "none"
-        },
-        {
-          "number": 9,
-          "lat": 31.1931976,
-          "lon": -98.0722053,
-          "relative_m": 93,
-          "ground_m": 307.3,
-          "action": "none"
-        },
-        {
-          "number": 10,
-          "lat": 31.1930057,
-          "lon": -98.072835,
+          "lat": 31.1912899,
+          "lon": -98.087256,
           "relative_m": 96,
-          "ground_m": 310.5,
-          "action": "none"
-        },
-        {
-          "number": 11,
-          "lat": 31.1938897,
-          "lon": -98.07322,
-          "relative_m": 102,
-          "ground_m": 316.1,
-          "action": "none"
-        },
-        {
-          "number": 12,
-          "lat": 31.1942496,
-          "lon": -98.0720391,
-          "relative_m": 95,
-          "ground_m": 309.3,
-          "action": "none"
-        },
-        {
-          "number": 13,
-          "lat": 31.1960727,
-          "lon": -98.0660562,
-          "relative_m": 113,
-          "ground_m": 327.5,
-          "action": "none"
-        },
-        {
-          "number": 14,
-          "lat": 31.1969568,
-          "lon": -98.066441,
-          "relative_m": 107,
-          "ground_m": 321.1,
-          "action": "none"
-        },
-        {
-          "number": 15,
-          "lat": 31.1953976,
-          "lon": -98.0715581,
-          "relative_m": 99,
-          "ground_m": 313.6,
-          "action": "none"
-        },
-        {
-          "number": 16,
-          "lat": 31.1947738,
-          "lon": -98.0736049,
-          "relative_m": 110,
-          "ground_m": 323.9,
-          "action": "none"
-        },
-        {
-          "number": 17,
-          "lat": 31.1956579,
-          "lon": -98.0739898,
-          "relative_m": 115,
-          "ground_m": 329.6,
-          "action": "none"
-        },
-        {
-          "number": 18,
-          "lat": 31.1968814,
-          "lon": -98.0699749,
-          "relative_m": 105,
-          "ground_m": 318.8,
-          "action": "none"
-        },
-        {
-          "number": 19,
-          "lat": 31.1978409,
-          "lon": -98.0668259,
-          "relative_m": 109,
-          "ground_m": 323.2,
-          "action": "none"
-        },
-        {
-          "number": 20,
-          "lat": 31.198725,
-          "lon": -98.0672108,
-          "relative_m": 113,
-          "ground_m": 327.3,
-          "action": "none"
-        },
-        {
-          "number": 21,
-          "lat": 31.1980773,
-          "lon": -98.0693364,
-          "relative_m": 107,
-          "ground_m": 321.7,
-          "action": "none"
-        },
-        {
-          "number": 22,
-          "lat": 31.1970218,
-          "lon": -98.0728003,
-          "relative_m": 118,
-          "ground_m": 331.9,
-          "action": "none"
-        },
-        {
-          "number": 23,
-          "lat": 31.196542,
-          "lon": -98.0743748,
-          "relative_m": 113,
-          "ground_m": 327.1,
-          "action": "stopRecord"
-        },
-        {
-          "number": 24,
-          "lat": 31.1963532,
-          "lon": -98.073578,
-          "relative_m": 117,
-          "ground_m": 331.1,
-          "action": "none"
-        },
-        {
-          "number": 25,
-          "lat": 31.1957867,
-          "lon": -98.0711877,
-          "relative_m": 101,
-          "ground_m": 315.4,
-          "action": "none"
-        },
-        {
-          "number": 26,
-          "lat": 31.1954468,
-          "lon": -98.0697536,
-          "relative_m": 100,
-          "ground_m": 314.3,
-          "action": "none"
-        }
-      ],
-      "priority": 1,
-      "additional_ha": 48.05
-    },
-    {
-      "id": "E-13",
-      "home_lon_lat": [
-        -98.0648953,
-        31.2028914
-      ],
-      "home_ground_m": 333.9,
-      "sweep_degrees_ccw_from_east": 20,
-      "passes": 6,
-      "route_m": 5744,
-      "estimated_minutes": 14.97,
-      "maximum_home_radius_m": 453,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.2028914,
-          "lon": -98.0648953,
-          "relative_m": 100,
-          "ground_m": 333.9,
-          "action": "none"
-        },
-        {
-          "number": 2,
-          "lat": 31.1996023,
-          "lon": -98.0675927,
-          "relative_m": 100,
-          "ground_m": 333.5,
+          "ground_m": 295.9,
           "action": "startRecord"
         },
         {
           "number": 3,
-          "lat": 31.1999157,
-          "lon": -98.0665643,
-          "relative_m": 101,
-          "ground_m": 334.7,
-          "action": "none"
-        },
-        {
-          "number": 4,
-          "lat": 31.2003495,
-          "lon": -98.0651404,
-          "relative_m": 92,
-          "ground_m": 326.1,
-          "action": "none"
-        },
-        {
-          "number": 5,
-          "lat": 31.2017714,
-          "lon": -98.0604728,
-          "relative_m": 117,
-          "ground_m": 351.0,
-          "action": "none"
-        },
-        {
-          "number": 6,
-          "lat": 31.2026458,
-          "lon": -98.060839,
-          "relative_m": 116,
-          "ground_m": 350.4,
-          "action": "none"
-        },
-        {
-          "number": 7,
-          "lat": 31.2013325,
-          "lon": -98.06515,
-          "relative_m": 95,
-          "ground_m": 329.2,
-          "action": "none"
-        },
-        {
-          "number": 8,
-          "lat": 31.2008072,
-          "lon": -98.0668744,
-          "relative_m": 103,
-          "ground_m": 337.2,
-          "action": "none"
-        },
-        {
-          "number": 9,
-          "lat": 31.2004729,
-          "lon": -98.0679717,
-          "relative_m": 97,
-          "ground_m": 331.2,
-          "action": "none"
-        },
-        {
-          "number": 10,
-          "lat": 31.2013434,
-          "lon": -98.0683507,
-          "relative_m": 102,
-          "ground_m": 336.2,
-          "action": "none"
-        },
-        {
-          "number": 11,
-          "lat": 31.2017737,
-          "lon": -98.0669383,
+          "lat": 31.193653,
+          "lon": -98.0812312,
           "relative_m": 105,
-          "ground_m": 339.3,
-          "action": "none"
-        },
-        {
-          "number": 12,
-          "lat": 31.202467,
-          "lon": -98.0646628,
-          "relative_m": 98,
-          "ground_m": 331.9,
-          "action": "none"
-        },
-        {
-          "number": 13,
-          "lat": 31.2035188,
-          "lon": -98.0612102,
-          "relative_m": 120,
-          "ground_m": 353.8,
-          "action": "none"
-        },
-        {
-          "number": 14,
-          "lat": 31.2043905,
-          "lon": -98.0615851,
-          "relative_m": 119,
-          "ground_m": 352.9,
-          "action": "none"
-        },
-        {
-          "number": 15,
-          "lat": 31.2033621,
-          "lon": -98.0649612,
-          "relative_m": 102,
-          "ground_m": 336.1,
-          "action": "none"
-        },
-        {
-          "number": 16,
-          "lat": 31.2022139,
-          "lon": -98.0687297,
-          "relative_m": 106,
-          "ground_m": 340.2,
-          "action": "none"
-        },
-        {
-          "number": 17,
-          "lat": 31.2030845,
-          "lon": -98.0691088,
-          "relative_m": 108,
-          "ground_m": 342.0,
-          "action": "none"
-        },
-        {
-          "number": 18,
-          "lat": 31.2035392,
-          "lon": -98.0676162,
-          "relative_m": 113,
-          "ground_m": 346.5,
-          "action": "none"
-        },
-        {
-          "number": 19,
-          "lat": 31.2041615,
-          "lon": -98.0655737,
-          "relative_m": 103,
-          "ground_m": 337.4,
-          "action": "none"
-        },
-        {
-          "number": 20,
-          "lat": 31.2052623,
-          "lon": -98.0619601,
-          "relative_m": 120,
-          "ground_m": 353.6,
-          "action": "none"
-        },
-        {
-          "number": 21,
-          "lat": 31.2061341,
-          "lon": -98.062335,
-          "relative_m": 122,
-          "ground_m": 355.6,
-          "action": "none"
-        },
-        {
-          "number": 22,
-          "lat": 31.2053679,
-          "lon": -98.0648503,
-          "relative_m": 106,
-          "ground_m": 340.3,
-          "action": "none"
-        },
-        {
-          "number": 23,
-          "lat": 31.2045537,
-          "lon": -98.0675228,
-          "relative_m": 117,
-          "ground_m": 350.5,
-          "action": "none"
-        },
-        {
-          "number": 24,
-          "lat": 31.203955,
-          "lon": -98.0694878,
-          "relative_m": 107,
-          "ground_m": 341.1,
-          "action": "stopRecord"
-        },
-        {
-          "number": 25,
-          "lat": 31.2036005,
-          "lon": -98.0679569,
-          "relative_m": 114,
-          "ground_m": 347.9,
-          "action": "none"
-        },
-        {
-          "number": 26,
-          "lat": 31.2028914,
-          "lon": -98.0648953,
-          "relative_m": 100,
-          "ground_m": 333.9,
-          "action": "none"
-        }
-      ],
-      "priority": 2,
-      "additional_ha": 47.29
-    },
-    {
-      "id": "E-11",
-      "home_lon_lat": [
-        -98.0720212,
-        31.2006559
-      ],
-      "home_ground_m": 332.4,
-      "sweep_degrees_ccw_from_east": 20,
-      "passes": 6,
-      "route_m": 5778,
-      "estimated_minutes": 15.03,
-      "maximum_home_radius_m": 457,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.2006559,
-          "lon": -98.0720212,
-          "relative_m": 100,
-          "ground_m": 332.4,
-          "action": "none"
-        },
-        {
-          "number": 2,
-          "lat": 31.1993103,
-          "lon": -98.0731078,
-          "relative_m": 93,
-          "ground_m": 325.1,
-          "action": "none"
-        },
-        {
-          "number": 3,
-          "lat": 31.1973212,
-          "lon": -98.0747141,
-          "relative_m": 90,
-          "ground_m": 321.9,
-          "action": "startRecord"
-        },
-        {
-          "number": 4,
-          "lat": 31.1980409,
-          "lon": -98.0723523,
-          "relative_m": 102,
-          "ground_m": 334.9,
-          "action": "none"
-        },
-        {
-          "number": 5,
-          "lat": 31.1984007,
-          "lon": -98.0711714,
-          "relative_m": 102,
-          "ground_m": 334.7,
-          "action": "none"
-        },
-        {
-          "number": 6,
-          "lat": 31.1989765,
-          "lon": -98.069282,
-          "relative_m": 93,
-          "ground_m": 325.6,
-          "action": "none"
-        },
-        {
-          "number": 7,
-          "lat": 31.1992403,
-          "lon": -98.068416,
-          "relative_m": 94,
-          "ground_m": 326.4,
-          "action": "none"
-        },
-        {
-          "number": 8,
-          "lat": 31.1995042,
-          "lon": -98.06755,
-          "relative_m": 101,
-          "ground_m": 333.1,
-          "action": "none"
-        },
-        {
-          "number": 9,
-          "lat": 31.200392,
-          "lon": -98.0679365,
-          "relative_m": 99,
-          "ground_m": 330.9,
-          "action": "none"
-        },
-        {
-          "number": 10,
-          "lat": 31.1994325,
-          "lon": -98.0710856,
-          "relative_m": 105,
-          "ground_m": 337.3,
-          "action": "none"
-        },
-        {
-          "number": 11,
-          "lat": 31.198209,
-          "lon": -98.0751007,
-          "relative_m": 85,
-          "ground_m": 317.6,
-          "action": "none"
-        },
-        {
-          "number": 12,
-          "lat": 31.1990969,
-          "lon": -98.0754873,
-          "relative_m": 87,
-          "ground_m": 319.4,
-          "action": "none"
-        },
-        {
-          "number": 13,
-          "lat": 31.1995287,
-          "lon": -98.0740702,
-          "relative_m": 88,
-          "ground_m": 320.2,
-          "action": "none"
-        },
-        {
-          "number": 14,
-          "lat": 31.2005123,
-          "lon": -98.0708424,
-          "relative_m": 107,
-          "ground_m": 339.4,
-          "action": "none"
-        },
-        {
-          "number": 15,
-          "lat": 31.2012799,
-          "lon": -98.0683231,
-          "relative_m": 103,
-          "ground_m": 335.8,
-          "action": "none"
-        },
-        {
-          "number": 16,
-          "lat": 31.2021678,
-          "lon": -98.0687096,
-          "relative_m": 107,
-          "ground_m": 339.7,
-          "action": "none"
-        },
-        {
-          "number": 17,
-          "lat": 31.2015441,
-          "lon": -98.0707566,
-          "relative_m": 109,
-          "ground_m": 341.2,
-          "action": "none"
-        },
-        {
-          "number": 18,
-          "lat": 31.2012322,
-          "lon": -98.0717801,
-          "relative_m": 106,
-          "ground_m": 338.3,
-          "action": "none"
-        },
-        {
-          "number": 19,
-          "lat": 31.2010403,
-          "lon": -98.0724099,
-          "relative_m": 96,
-          "ground_m": 328.8,
-          "action": "none"
-        },
-        {
-          "number": 20,
-          "lat": 31.2007044,
-          "lon": -98.0735121,
-          "relative_m": 91,
-          "ground_m": 323.6,
-          "action": "none"
-        },
-        {
-          "number": 21,
-          "lat": 31.1999847,
-          "lon": -98.0758739,
-          "relative_m": 92,
-          "ground_m": 324.1,
-          "action": "none"
-        },
-        {
-          "number": 22,
-          "lat": 31.2008725,
-          "lon": -98.0762605,
-          "relative_m": 94,
-          "ground_m": 326.4,
-          "action": "none"
-        },
-        {
-          "number": 23,
-          "lat": 31.2018802,
-          "lon": -98.0729539,
-          "relative_m": 93,
-          "ground_m": 325.6,
-          "action": "none"
-        },
-        {
-          "number": 24,
-          "lat": 31.202336,
-          "lon": -98.0714581,
-          "relative_m": 105,
-          "ground_m": 337.8,
-          "action": "none"
-        },
-        {
-          "number": 25,
-          "lat": 31.2030556,
-          "lon": -98.0690962,
-          "relative_m": 110,
-          "ground_m": 342.1,
-          "action": "none"
-        },
-        {
-          "number": 26,
-          "lat": 31.2039435,
-          "lon": -98.0694828,
-          "relative_m": 109,
-          "ground_m": 341.1,
-          "action": "none"
-        },
-        {
-          "number": 27,
-          "lat": 31.2032958,
-          "lon": -98.0716085,
-          "relative_m": 98,
-          "ground_m": 330.1,
-          "action": "none"
-        },
-        {
-          "number": 28,
-          "lat": 31.2017604,
-          "lon": -98.0766471,
-          "relative_m": 90,
-          "ground_m": 322.8,
-          "action": "stopRecord"
-        },
-        {
-          "number": 29,
-          "lat": 31.2014367,
-          "lon": -98.0752912,
-          "relative_m": 96,
-          "ground_m": 328.5,
-          "action": "none"
-        },
-        {
-          "number": 30,
-          "lat": 31.2010368,
-          "lon": -98.0736163,
-          "relative_m": 91,
-          "ground_m": 323.5,
-          "action": "none"
-        },
-        {
-          "number": 31,
-          "lat": 31.2006559,
-          "lon": -98.0720212,
-          "relative_m": 100,
-          "ground_m": 332.4,
-          "action": "none"
-        }
-      ],
-      "priority": 3,
-      "additional_ha": 44.56
-    },
-    {
-      "id": "E-12",
-      "home_lon_lat": [
-        -98.0627364,
-        31.1976978
-      ],
-      "home_ground_m": 340.6,
-      "sweep_degrees_ccw_from_east": 105,
-      "passes": 7,
-      "route_m": 5813,
-      "estimated_minutes": 15.36,
-      "maximum_home_radius_m": 455,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.1976978,
-          "lon": -98.0627364,
-          "relative_m": 100,
-          "ground_m": 340.6,
-          "action": "none"
-        },
-        {
-          "number": 2,
-          "lat": 31.1968537,
-          "lon": -98.0607351,
-          "relative_m": 89,
-          "ground_m": 329.3,
-          "action": "none"
-        },
-        {
-          "number": 3,
-          "lat": 31.1963222,
-          "lon": -98.059475,
-          "relative_m": 92,
-          "ground_m": 332.4,
-          "action": "none"
-        },
-        {
-          "number": 4,
-          "lat": 31.1959783,
-          "lon": -98.0586597,
-          "relative_m": 86,
-          "ground_m": 326.9,
-          "action": "startRecord"
-        },
-        {
-          "number": 5,
-          "lat": 31.1968119,
-          "lon": -98.0589108,
-          "relative_m": 93,
-          "ground_m": 333.7,
-          "action": "none"
-        },
-        {
-          "number": 6,
-          "lat": 31.1995907,
-          "lon": -98.0597475,
-          "relative_m": 99,
-          "ground_m": 339.1,
-          "action": "none"
-        },
-        {
-          "number": 7,
-          "lat": 31.2011884,
-          "lon": -98.0602287,
-          "relative_m": 109,
-          "ground_m": 349.5,
-          "action": "none"
-        },
-        {
-          "number": 8,
-          "lat": 31.2010983,
-          "lon": -98.061399,
-          "relative_m": 106,
-          "ground_m": 346.5,
-          "action": "none"
-        },
-        {
-          "number": 9,
-          "lat": 31.2001291,
-          "lon": -98.0611071,
-          "relative_m": 106,
-          "ground_m": 347.1,
-          "action": "none"
-        },
-        {
-          "number": 10,
-          "lat": 31.1956292,
-          "lon": -98.059752,
-          "relative_m": 85,
-          "ground_m": 325.4,
-          "action": "none"
-        },
-        {
-          "number": 11,
-          "lat": 31.1952817,
-          "lon": -98.0608447,
-          "relative_m": 86,
-          "ground_m": 326.3,
-          "action": "none"
-        },
-        {
-          "number": 12,
-          "lat": 31.1990176,
-          "lon": -98.0619698,
-          "relative_m": 105,
-          "ground_m": 345.2,
-          "action": "none"
-        },
-        {
-          "number": 13,
-          "lat": 31.2007472,
-          "lon": -98.0624907,
-          "relative_m": 98,
-          "ground_m": 338.8,
-          "action": "none"
-        },
-        {
-          "number": 14,
-          "lat": 31.2003961,
-          "lon": -98.0635824,
-          "relative_m": 93,
-          "ground_m": 333.2,
-          "action": "none"
-        },
-        {
-          "number": 15,
-          "lat": 31.1981149,
-          "lon": -98.0628954,
-          "relative_m": 101,
-          "ground_m": 342.0,
-          "action": "none"
-        },
-        {
-          "number": 16,
-          "lat": 31.1961795,
-          "lon": -98.0623124,
-          "relative_m": 99,
-          "ground_m": 339.6,
-          "action": "none"
-        },
-        {
-          "number": 17,
-          "lat": 31.1949352,
-          "lon": -98.0619377,
-          "relative_m": 92,
-          "ground_m": 332.4,
-          "action": "none"
-        },
-        {
-          "number": 18,
-          "lat": 31.1945887,
-          "lon": -98.0630307,
-          "relative_m": 95,
-          "ground_m": 335.8,
-          "action": "none"
-        },
-        {
-          "number": 19,
-          "lat": 31.1956247,
-          "lon": -98.0633428,
-          "relative_m": 100,
-          "ground_m": 340.5,
-          "action": "none"
-        },
-        {
-          "number": 20,
-          "lat": 31.1974895,
-          "lon": -98.0639044,
-          "relative_m": 100,
-          "ground_m": 340.2,
-          "action": "none"
-        },
-        {
-          "number": 21,
-          "lat": 31.2000449,
-          "lon": -98.0646741,
-          "relative_m": 86,
-          "ground_m": 327.0,
-          "action": "none"
-        },
-        {
-          "number": 22,
-          "lat": 31.1996938,
-          "lon": -98.0657657,
-          "relative_m": 87,
-          "ground_m": 327.7,
-          "action": "none"
-        },
-        {
-          "number": 23,
-          "lat": 31.1985207,
-          "lon": -98.0654124,
-          "relative_m": 83,
-          "ground_m": 324.0,
-          "action": "none"
-        },
-        {
-          "number": 24,
-          "lat": 31.1954843,
-          "lon": -98.0644979,
-          "relative_m": 96,
-          "ground_m": 337.0,
-          "action": "none"
-        },
-        {
-          "number": 25,
-          "lat": 31.1942422,
-          "lon": -98.0641237,
-          "relative_m": 94,
-          "ground_m": 334.9,
-          "action": "none"
-        },
-        {
-          "number": 26,
-          "lat": 31.194703,
-          "lon": -98.0654599,
-          "relative_m": 96,
-          "ground_m": 336.2,
-          "action": "none"
-        },
-        {
-          "number": 27,
-          "lat": 31.1973344,
-          "lon": -98.0662525,
-          "relative_m": 80,
-          "ground_m": 321.0,
-          "action": "none"
-        },
-        {
-          "number": 28,
-          "lat": 31.1993426,
-          "lon": -98.0668574,
-          "relative_m": 90,
-          "ground_m": 330.8,
-          "action": "stopRecord"
-        },
-        {
-          "number": 29,
-          "lat": 31.1987445,
-          "lon": -98.0653588,
-          "relative_m": 83,
-          "ground_m": 324.0,
-          "action": "none"
-        },
-        {
-          "number": 30,
-          "lat": 31.1981165,
-          "lon": -98.0637853,
-          "relative_m": 97,
-          "ground_m": 338.0,
-          "action": "none"
-        },
-        {
-          "number": 31,
-          "lat": 31.1976978,
-          "lon": -98.0627364,
-          "relative_m": 100,
-          "ground_m": 340.6,
-          "action": "none"
-        }
-      ],
-      "priority": 4,
-      "additional_ha": 43.87
-    },
-    {
-      "id": "E-01",
-      "home_lon_lat": [
-        -98.0840985,
-        31.191953
-      ],
-      "home_ground_m": 299.6,
-      "sweep_degrees_ccw_from_east": 25,
-      "passes": 4,
-      "route_m": 3592,
-      "estimated_minutes": 10.45,
-      "maximum_home_radius_m": 410,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.191953,
-          "lon": -98.0840985,
-          "relative_m": 100,
-          "ground_m": 299.6,
-          "action": "none"
-        },
-        {
-          "number": 2,
-          "lat": 31.1893872,
-          "lon": -98.0872014,
-          "relative_m": 95,
-          "ground_m": 294.5,
-          "action": "startRecord"
-        },
-        {
-          "number": 3,
-          "lat": 31.1920077,
-          "lon": -98.0805205,
-          "relative_m": 106,
-          "ground_m": 305.1,
+          "ground_m": 304.8,
           "action": "none"
         },
         {
@@ -1718,521 +740,92 @@
           "number": 5,
           "lat": 31.1901261,
           "lon": -98.0877702,
-          "relative_m": 94,
+          "relative_m": 93,
           "ground_m": 293.1,
           "action": "none"
         },
         {
           "number": 6,
-          "lat": 31.1912899,
-          "lon": -98.087256,
-          "relative_m": 96,
-          "ground_m": 295.9,
-          "action": "none"
-        },
-        {
-          "number": 7,
-          "lat": 31.193653,
-          "lon": -98.0812312,
-          "relative_m": 105,
-          "ground_m": 304.8,
-          "action": "none"
-        },
-        {
-          "number": 8,
-          "lat": 31.1944747,
-          "lon": -98.081589,
-          "relative_m": 105,
-          "ground_m": 305.0,
-          "action": "none"
-        },
-        {
-          "number": 9,
-          "lat": 31.192456,
-          "lon": -98.0867356,
-          "relative_m": 98,
-          "ground_m": 297.9,
-          "action": "stopRecord"
-        },
-        {
-          "number": 10,
-          "lat": 31.191953,
-          "lon": -98.0840985,
-          "relative_m": 100,
-          "ground_m": 299.6,
-          "action": "none"
-        }
-      ],
-      "priority": 5,
-      "additional_ha": 26.95
-    },
-    {
-      "id": "E-08",
-      "home_lon_lat": [
-        -98.0810822,
-        31.199212
-      ],
-      "home_ground_m": 305.7,
-      "sweep_degrees_ccw_from_east": 25,
-      "passes": 3,
-      "route_m": 1738,
-      "estimated_minutes": 6.75,
-      "maximum_home_radius_m": 259,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.199212,
-          "lon": -98.0810822,
-          "relative_m": 100,
-          "ground_m": 305.7,
-          "action": "none"
-        },
-        {
-          "number": 2,
-          "lat": 31.1978989,
-          "lon": -98.0811899,
-          "relative_m": 103,
-          "ground_m": 308.7,
-          "action": "startRecord"
-        },
-        {
-          "number": 3,
-          "lat": 31.1986966,
-          "lon": -98.0791558,
-          "relative_m": 109,
-          "ground_m": 315.0,
-          "action": "none"
-        },
-        {
-          "number": 4,
-          "lat": 31.1997713,
-          "lon": -98.0791453,
-          "relative_m": 106,
-          "ground_m": 312.1,
-          "action": "none"
-        },
-        {
-          "number": 5,
-          "lat": 31.1985632,
-          "lon": -98.082226,
-          "relative_m": 96,
-          "ground_m": 301.9,
-          "action": "none"
-        },
-        {
-          "number": 6,
-          "lat": 31.1981801,
-          "lon": -98.0832028,
-          "relative_m": 97,
-          "ground_m": 302.6,
-          "action": "none"
-        },
-        {
-          "number": 7,
-          "lat": 31.1990946,
-          "lon": -98.0836011,
-          "relative_m": 101,
-          "ground_m": 306.2,
-          "action": "none"
-        },
-        {
-          "number": 8,
-          "lat": 31.2000742,
-          "lon": -98.0811031,
-          "relative_m": 100,
-          "ground_m": 306.0,
-          "action": "none"
-        },
-        {
-          "number": 9,
-          "lat": 31.2008461,
-          "lon": -98.0791349,
-          "relative_m": 108,
-          "ground_m": 313.5,
-          "action": "stopRecord"
-        },
-        {
-          "number": 10,
-          "lat": 31.199212,
-          "lon": -98.0810822,
-          "relative_m": 100,
-          "ground_m": 305.7,
-          "action": "none"
-        }
-      ],
-      "priority": 6,
-      "additional_ha": 13.26
-    },
-    {
-      "id": "E-09",
-      "home_lon_lat": [
-        -98.0769723,
-        31.1994429
-      ],
-      "home_ground_m": 322.0,
-      "sweep_degrees_ccw_from_east": 60,
-      "passes": 6,
-      "route_m": 2605,
-      "estimated_minutes": 9.16,
-      "maximum_home_radius_m": 350,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.1994429,
-          "lon": -98.0769723,
-          "relative_m": 100,
-          "ground_m": 322.0,
-          "action": "none"
-        },
-        {
-          "number": 2,
-          "lat": 31.1979657,
-          "lon": -98.0761137,
-          "relative_m": 93,
-          "ground_m": 315.2,
-          "action": "none"
-        },
-        {
-          "number": 3,
-          "lat": 31.196617,
-          "lon": -98.0753298,
-          "relative_m": 99,
-          "ground_m": 321.2,
-          "action": "startRecord"
-        },
-        {
-          "number": 4,
-          "lat": 31.1974404,
-          "lon": -98.074766,
-          "relative_m": 100,
-          "ground_m": 321.7,
-          "action": "none"
-        },
-        {
-          "number": 5,
-          "lat": 31.1985668,
-          "lon": -98.0752564,
-          "relative_m": 95,
-          "ground_m": 317.1,
-          "action": "none"
-        },
-        {
-          "number": 6,
-          "lat": 31.1972974,
-          "lon": -98.0761255,
+          "lat": 31.1893872,
+          "lon": -98.0872014,
           "relative_m": 94,
-          "ground_m": 315.5,
+          "ground_m": 294.5,
           "action": "none"
         },
         {
           "number": 7,
-          "lat": 31.1984615,
-          "lon": -98.0765901,
-          "relative_m": 97,
-          "ground_m": 318.8,
+          "lat": 31.1920077,
+          "lon": -98.0805205,
+          "relative_m": 105,
+          "ground_m": 305.1,
           "action": "none"
         },
         {
           "number": 8,
-          "lat": 31.1996931,
-          "lon": -98.0757469,
-          "relative_m": 101,
-          "ground_m": 323.0,
+          "lat": 31.1921412,
+          "lon": -98.080393,
+          "relative_m": 105,
+          "ground_m": 305.5,
           "action": "none"
         },
         {
           "number": 9,
-          "lat": 31.2008194,
-          "lon": -98.0762373,
-          "relative_m": 104,
-          "ground_m": 326.4,
+          "lat": 31.1947361,
+          "lon": -98.081175,
+          "relative_m": 105,
+          "ground_m": 305.5,
           "action": "none"
         },
         {
           "number": 10,
-          "lat": 31.1985062,
-          "lon": -98.0778211,
-          "relative_m": 97,
-          "ground_m": 319.2,
+          "lat": 31.1947557,
+          "lon": -98.0811139,
+          "relative_m": 105,
+          "ground_m": 305.5,
           "action": "none"
         },
         {
           "number": 11,
-          "lat": 31.1983953,
-          "lon": -98.0791587,
-          "relative_m": 94,
-          "ground_m": 315.7,
+          "lat": 31.1951004,
+          "lon": -98.0813897,
+          "relative_m": 101,
+          "ground_m": 301.3,
           "action": "none"
         },
         {
           "number": 12,
-          "lat": 31.2019458,
-          "lon": -98.0767278,
-          "relative_m": 99,
-          "ground_m": 321.4,
+          "lat": 31.1962494,
+          "lon": -98.0823092,
+          "relative_m": 102,
+          "ground_m": 302.1,
           "action": "none"
         },
         {
           "number": 13,
-          "lat": 31.2014926,
-          "lon": -98.0782998,
-          "relative_m": 94,
-          "ground_m": 315.5,
+          "lat": 31.1966621,
+          "lon": -98.0818313,
+          "relative_m": 105,
+          "ground_m": 304.6,
           "action": "none"
         },
         {
           "number": 14,
-          "lat": 31.2002645,
-          "lon": -98.0791406,
-          "relative_m": 88,
-          "ground_m": 310.4,
-          "action": "stopRecord"
+          "lat": 31.1967833,
+          "lon": -98.0825944,
+          "relative_m": 103,
+          "ground_m": 302.7,
+          "action": "none"
         },
         {
           "number": 15,
-          "lat": 31.1994429,
-          "lon": -98.0769723,
-          "relative_m": 100,
-          "ground_m": 322.0,
-          "action": "none"
-        }
-      ],
-      "priority": 7,
-      "additional_ha": 13.7
-    },
-    {
-      "id": "E-04",
-      "home_lon_lat": [
-        -98.0741232,
-        31.1942285
-      ],
-      "home_ground_m": 322.0,
-      "sweep_degrees_ccw_from_east": 110,
-      "passes": 2,
-      "route_m": 1945,
-      "estimated_minutes": 6.87,
-      "maximum_home_radius_m": 325,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.1942285,
-          "lon": -98.0741232,
-          "relative_m": 100,
-          "ground_m": 322.0,
-          "action": "none"
-        },
-        {
-          "number": 2,
-          "lat": 31.1915893,
-          "lon": -98.0726282,
-          "relative_m": 84,
-          "ground_m": 306.4,
-          "action": "startRecord"
-        },
-        {
-          "number": 3,
-          "lat": 31.193212,
-          "lon": -98.0732974,
-          "relative_m": 91,
-          "ground_m": 312.8,
-          "action": "none"
-        },
-        {
-          "number": 4,
-          "lat": 31.1955108,
-          "lon": -98.0742454,
-          "relative_m": 109,
-          "ground_m": 331.1,
-          "action": "none"
-        },
-        {
-          "number": 5,
-          "lat": 31.1967954,
-          "lon": -98.0747752,
-          "relative_m": 102,
-          "ground_m": 324.1,
-          "action": "none"
-        },
-        {
-          "number": 6,
-          "lat": 31.196564,
-          "lon": -98.0754945,
-          "relative_m": 99,
-          "ground_m": 321.2,
-          "action": "none"
-        },
-        {
-          "number": 7,
-          "lat": 31.1950147,
-          "lon": -98.0748556,
-          "relative_m": 106,
-          "ground_m": 328.4,
-          "action": "none"
-        },
-        {
-          "number": 8,
-          "lat": 31.1913773,
-          "lon": -98.0733555,
-          "relative_m": 85,
-          "ground_m": 307.5,
-          "action": "stopRecord"
-        },
-        {
-          "number": 9,
-          "lat": 31.1942285,
-          "lon": -98.0741232,
-          "relative_m": 100,
-          "ground_m": 322.0,
-          "action": "none"
-        }
-      ],
-      "priority": 8,
-      "additional_ha": 9.68
-    },
-    {
-      "id": "E-03",
-      "home_lon_lat": [
-        -98.0839065,
-        31.1975915
-      ],
-      "home_ground_m": 301.1,
-      "sweep_degrees_ccw_from_east": 95,
-      "passes": 3,
-      "route_m": 1311,
-      "estimated_minutes": 5.96,
-      "maximum_home_radius_m": 206,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.1975915,
-          "lon": -98.0839065,
-          "relative_m": 100,
-          "ground_m": 301.1,
-          "action": "none"
-        },
-        {
-          "number": 2,
-          "lat": 31.1968354,
-          "lon": -98.0833066,
-          "relative_m": 98,
-          "ground_m": 298.6,
-          "action": "none"
-        },
-        {
-          "number": 3,
-          "lat": 31.1962538,
-          "lon": -98.082845,
-          "relative_m": 102,
-          "ground_m": 302.7,
-          "action": "startRecord"
-        },
-        {
-          "number": 4,
-          "lat": 31.1976549,
-          "lon": -98.082974,
-          "relative_m": 99,
-          "ground_m": 300.0,
-          "action": "none"
-        },
-        {
-          "number": 5,
-          "lat": 31.1994447,
-          "lon": -98.0841036,
-          "relative_m": 106,
-          "ground_m": 306.8,
-          "action": "none"
-        },
-        {
-          "number": 6,
-          "lat": 31.1962606,
-          "lon": -98.0838105,
-          "relative_m": 97,
-          "ground_m": 298.1,
-          "action": "none"
-        },
-        {
-          "number": 7,
-          "lat": 31.1962675,
-          "lon": -98.0847759,
-          "relative_m": 95,
-          "ground_m": 296.0,
-          "action": "none"
-        },
-        {
-          "number": 8,
-          "lat": 31.1980178,
-          "lon": -98.0849371,
-          "relative_m": 102,
-          "ground_m": 302.6,
-          "action": "stopRecord"
-        },
-        {
-          "number": 9,
-          "lat": 31.1975915,
-          "lon": -98.0839065,
-          "relative_m": 100,
-          "ground_m": 301.1,
-          "action": "none"
-        }
-      ],
-      "priority": 9,
-      "additional_ha": 7.93
-    },
-    {
-      "id": "E-02",
-      "home_lon_lat": [
-        -98.0841715,
-        31.1947972
-      ],
-      "home_ground_m": 300.7,
-      "sweep_degrees_ccw_from_east": 80,
-      "passes": 5,
-      "route_m": 1949,
-      "estimated_minutes": 7.68,
-      "maximum_home_radius_m": 284,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.1947972,
-          "lon": -98.0841715,
-          "relative_m": 100,
-          "ground_m": 300.7,
-          "action": "none"
-        },
-        {
-          "number": 2,
-          "lat": 31.194418,
-          "lon": -98.0821634,
-          "relative_m": 103,
-          "ground_m": 303.9,
-          "action": "startRecord"
-        },
-        {
-          "number": 3,
-          "lat": 31.1953389,
-          "lon": -98.0819654,
-          "relative_m": 102,
-          "ground_m": 302.2,
-          "action": "none"
-        },
-        {
-          "number": 4,
-          "lat": 31.1959674,
-          "lon": -98.0825027,
-          "relative_m": 98,
-          "ground_m": 299.0,
-          "action": "none"
-        },
-        {
-          "number": 5,
           "lat": 31.1962531,
           "lon": -98.082747,
-          "relative_m": 102,
+          "relative_m": 103,
           "ground_m": 302.7,
           "action": "none"
         },
         {
-          "number": 6,
+          "number": 16,
           "lat": 31.1957623,
           "lon": -98.0828525,
           "relative_m": 98,
@@ -2240,7 +833,7 @@
           "action": "none"
         },
         {
-          "number": 7,
+          "number": 17,
           "lat": 31.1940797,
           "lon": -98.0832144,
           "relative_m": 102,
@@ -2248,15 +841,63 @@
           "action": "none"
         },
         {
-          "number": 8,
+          "number": 18,
+          "lat": 31.194418,
+          "lon": -98.0821634,
+          "relative_m": 104,
+          "ground_m": 303.9,
+          "action": "none"
+        },
+        {
+          "number": 19,
+          "lat": 31.1953389,
+          "lon": -98.0819654,
+          "relative_m": 102,
+          "ground_m": 302.2,
+          "action": "none"
+        },
+        {
+          "number": 20,
+          "lat": 31.1944747,
+          "lon": -98.081589,
+          "relative_m": 105,
+          "ground_m": 305.0,
+          "action": "none"
+        },
+        {
+          "number": 21,
+          "lat": 31.192456,
+          "lon": -98.0867356,
+          "relative_m": 98,
+          "ground_m": 297.9,
+          "action": "none"
+        },
+        {
+          "number": 22,
+          "lat": 31.193065,
+          "lon": -98.0863673,
+          "relative_m": 99,
+          "ground_m": 298.9,
+          "action": "none"
+        },
+        {
+          "number": 23,
+          "lat": 31.1947491,
+          "lon": -98.0860052,
+          "relative_m": 95,
+          "ground_m": 295.0,
+          "action": "none"
+        },
+        {
+          "number": 24,
           "lat": 31.1937415,
           "lon": -98.0842654,
-          "relative_m": 100,
+          "relative_m": 101,
           "ground_m": 301.0,
           "action": "none"
         },
         {
-          "number": 9,
+          "number": 25,
           "lat": 31.19626,
           "lon": -98.0837237,
           "relative_m": 98,
@@ -2264,219 +905,1353 @@
           "action": "none"
         },
         {
-          "number": 10,
-          "lat": 31.196267,
-          "lon": -98.0847005,
-          "relative_m": 95,
+          "number": 26,
+          "lat": 31.1975803,
+          "lon": -98.0848968,
+          "relative_m": 102,
+          "ground_m": 301.7,
+          "action": "none"
+        },
+        {
+          "number": 27,
+          "lat": 31.1962675,
+          "lon": -98.0847759,
+          "relative_m": 96,
           "ground_m": 296.0,
           "action": "none"
         },
         {
-          "number": 11,
+          "number": 28,
+          "lat": 31.196267,
+          "lon": -98.0847005,
+          "relative_m": 96,
+          "ground_m": 296.0,
+          "action": "none"
+        },
+        {
+          "number": 29,
           "lat": 31.1934032,
           "lon": -98.0853164,
-          "relative_m": 99,
+          "relative_m": 100,
           "ground_m": 299.8,
-          "action": "none"
-        },
-        {
-          "number": 12,
-          "lat": 31.193065,
-          "lon": -98.0863673,
-          "relative_m": 98,
-          "ground_m": 298.9,
-          "action": "none"
-        },
-        {
-          "number": 13,
-          "lat": 31.1947491,
-          "lon": -98.0860052,
-          "relative_m": 94,
-          "ground_m": 295.0,
           "action": "stopRecord"
         },
         {
-          "number": 14,
-          "lat": 31.1947972,
-          "lon": -98.0841715,
+          "number": 30,
+          "lat": 31.1932863,
+          "lon": -98.085,
           "relative_m": 100,
-          "ground_m": 300.7,
+          "ground_m": 300.1,
           "action": "none"
         }
-      ],
-      "priority": 10,
-      "additional_ha": 9.73
+      ]
     },
     {
-      "id": "E-05",
+      "id": "S2",
       "home_lon_lat": [
-        -98.080784,
-        31.1934386
+        -98.0807463,
+        31.1991144
       ],
-      "home_ground_m": 305.1,
-      "sweep_degrees_ccw_from_east": 105,
-      "passes": 1,
-      "route_m": 594,
-      "estimated_minutes": 4.1,
-      "maximum_home_radius_m": 149,
+      "home_ground_m": 307.8,
+      "passes": 10,
+      "ideal_level_return_max_agl_m": 118.63,
+      "route_m": 4142,
+      "estimated_minutes": 13.07,
+      "maximum_home_radius_m": 495,
       "waypoints": [
         {
           "number": 1,
-          "lat": 31.1934386,
-          "lon": -98.080784,
+          "lat": 31.1991144,
+          "lon": -98.0807463,
           "relative_m": 100,
-          "ground_m": 305.1,
+          "ground_m": 307.8,
           "action": "none"
         },
         {
           "number": 2,
-          "lat": 31.1921412,
-          "lon": -98.080393,
-          "relative_m": 100,
-          "ground_m": 305.5,
+          "lat": 31.1983953,
+          "lon": -98.0791587,
+          "relative_m": 108,
+          "ground_m": 315.7,
           "action": "startRecord"
         },
         {
           "number": 3,
-          "lat": 31.1947361,
-          "lon": -98.081175,
-          "relative_m": 100,
-          "ground_m": 305.5,
-          "action": "stopRecord"
-        },
-        {
-          "number": 4,
-          "lat": 31.1934386,
-          "lon": -98.080784,
-          "relative_m": 100,
-          "ground_m": 305.1,
-          "action": "none"
-        }
-      ],
-      "priority": 11,
-      "additional_ha": 2.55
-    },
-    {
-      "id": "E-06",
-      "home_lon_lat": [
-        -98.0817115,
-        31.1955025
-      ],
-      "home_ground_m": 301.2,
-      "sweep_degrees_ccw_from_east": 125,
-      "passes": 1,
-      "route_m": 402,
-      "estimated_minutes": 3.74,
-      "maximum_home_radius_m": 100,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.1955025,
-          "lon": -98.0817115,
-          "relative_m": 100,
-          "ground_m": 301.2,
-          "action": "none"
-        },
-        {
-          "number": 2,
-          "lat": 31.1947557,
-          "lon": -98.0811139,
-          "relative_m": 104,
-          "ground_m": 305.5,
-          "action": "startRecord"
-        },
-        {
-          "number": 3,
-          "lat": 31.1951004,
-          "lon": -98.0813897,
-          "relative_m": 100,
-          "ground_m": 301.3,
+          "lat": 31.2019458,
+          "lon": -98.0767278,
+          "relative_m": 114,
+          "ground_m": 321.4,
           "action": "none"
         },
         {
           "number": 4,
-          "lat": 31.1962494,
-          "lon": -98.0823092,
-          "relative_m": 101,
-          "ground_m": 302.1,
-          "action": "stopRecord"
+          "lat": 31.2008194,
+          "lon": -98.0762373,
+          "relative_m": 119,
+          "ground_m": 326.4,
+          "action": "none"
         },
         {
           "number": 5,
-          "lat": 31.1955025,
-          "lon": -98.0817115,
-          "relative_m": 100,
-          "ground_m": 301.2,
-          "action": "none"
-        }
-      ],
-      "priority": 12,
-      "additional_ha": 1.37
-    },
-    {
-      "id": "E-07",
-      "home_lon_lat": [
-        -98.0824301,
-        31.1973752
-      ],
-      "home_ground_m": 301.9,
-      "sweep_degrees_ccw_from_east": 170,
-      "passes": 2,
-      "route_m": 563,
-      "estimated_minutes": 4.31,
-      "maximum_home_radius_m": 103,
-      "waypoints": [
-        {
-          "number": 1,
-          "lat": 31.1973752,
-          "lon": -98.0824301,
-          "relative_m": 100,
-          "ground_m": 301.9,
+          "lat": 31.1985062,
+          "lon": -98.0778211,
+          "relative_m": 111,
+          "ground_m": 319.2,
           "action": "none"
         },
         {
-          "number": 2,
+          "number": 6,
+          "lat": 31.1986966,
+          "lon": -98.0791558,
+          "relative_m": 107,
+          "ground_m": 315.0,
+          "action": "none"
+        },
+        {
+          "number": 7,
+          "lat": 31.1978989,
+          "lon": -98.0811899,
+          "relative_m": 101,
+          "ground_m": 308.7,
+          "action": "none"
+        },
+        {
+          "number": 8,
           "lat": 31.1975839,
           "lon": -98.0813818,
-          "relative_m": 106,
+          "relative_m": 100,
           "ground_m": 307.8,
-          "action": "startRecord"
+          "action": "none"
         },
         {
-          "number": 3,
+          "number": 9,
           "lat": 31.1978506,
           "lon": -98.0830592,
-          "relative_m": 99,
+          "relative_m": 93,
           "ground_m": 300.6,
           "action": "none"
         },
         {
-          "number": 4,
-          "lat": 31.1967833,
-          "lon": -98.0825944,
-          "relative_m": 101,
+          "number": 10,
+          "lat": 31.1976549,
+          "lon": -98.082974,
+          "relative_m": 92,
+          "ground_m": 300.0,
+          "action": "none"
+        },
+        {
+          "number": 11,
+          "lat": 31.1962538,
+          "lon": -98.082845,
+          "relative_m": 95,
           "ground_m": 302.7,
           "action": "none"
         },
         {
-          "number": 5,
-          "lat": 31.1966621,
-          "lon": -98.0818313,
+          "number": 12,
+          "lat": 31.1962606,
+          "lon": -98.0838105,
+          "relative_m": 90,
+          "ground_m": 298.1,
+          "action": "none"
+        },
+        {
+          "number": 13,
+          "lat": 31.1994447,
+          "lon": -98.0841036,
+          "relative_m": 99,
+          "ground_m": 306.8,
+          "action": "none"
+        },
+        {
+          "number": 14,
+          "lat": 31.1990946,
+          "lon": -98.0836011,
+          "relative_m": 98,
+          "ground_m": 306.2,
+          "action": "none"
+        },
+        {
+          "number": 15,
+          "lat": 31.2000742,
+          "lon": -98.0811031,
+          "relative_m": 98,
+          "ground_m": 306.0,
+          "action": "none"
+        },
+        {
+          "number": 16,
+          "lat": 31.2008461,
+          "lon": -98.0791349,
+          "relative_m": 106,
+          "ground_m": 313.5,
+          "action": "none"
+        },
+        {
+          "number": 17,
+          "lat": 31.2014926,
+          "lon": -98.0782998,
+          "relative_m": 108,
+          "ground_m": 315.5,
+          "action": "none"
+        },
+        {
+          "number": 18,
+          "lat": 31.2002645,
+          "lon": -98.0791406,
           "relative_m": 103,
-          "ground_m": 304.6,
+          "ground_m": 310.4,
+          "action": "none"
+        },
+        {
+          "number": 19,
+          "lat": 31.1997713,
+          "lon": -98.0791453,
+          "relative_m": 104,
+          "ground_m": 312.1,
+          "action": "none"
+        },
+        {
+          "number": 20,
+          "lat": 31.1985632,
+          "lon": -98.082226,
+          "relative_m": 94,
+          "ground_m": 301.9,
+          "action": "none"
+        },
+        {
+          "number": 21,
+          "lat": 31.1981801,
+          "lon": -98.0832028,
+          "relative_m": 95,
+          "ground_m": 302.6,
+          "action": "none"
+        },
+        {
+          "number": 22,
+          "lat": 31.1975803,
+          "lon": -98.0848968,
+          "relative_m": 94,
+          "ground_m": 301.7,
+          "action": "none"
+        },
+        {
+          "number": 23,
+          "lat": 31.1980178,
+          "lon": -98.0849371,
+          "relative_m": 95,
+          "ground_m": 302.6,
           "action": "stopRecord"
         },
         {
-          "number": 6,
-          "lat": 31.1973752,
-          "lon": -98.0824301,
+          "number": 24,
+          "lat": 31.1987213,
+          "lon": -98.0822486,
+          "relative_m": 94,
+          "ground_m": 302.1,
+          "action": "none"
+        },
+        {
+          "number": 25,
+          "lat": 31.1991144,
+          "lon": -98.0807463,
           "relative_m": 100,
-          "ground_m": 301.9,
+          "ground_m": 307.8,
           "action": "none"
         }
+      ]
+    },
+    {
+      "id": "S3",
+      "home_lon_lat": [
+        -98.0723916,
+        31.1991653
       ],
-      "priority": 13,
-      "additional_ha": 1.11
+      "home_ground_m": 330.4,
+      "passes": 11,
+      "ideal_level_return_max_agl_m": 111.42,
+      "route_m": 7061,
+      "estimated_minutes": 18.74,
+      "maximum_home_radius_m": 497,
+      "waypoints": [
+        {
+          "number": 1,
+          "lat": 31.1991653,
+          "lon": -98.0723916,
+          "relative_m": 100,
+          "ground_m": 330.4,
+          "action": "none"
+        },
+        {
+          "number": 2,
+          "lat": 31.1973212,
+          "lon": -98.0747141,
+          "relative_m": 92,
+          "ground_m": 321.9,
+          "action": "startRecord"
+        },
+        {
+          "number": 3,
+          "lat": 31.1980409,
+          "lon": -98.0723523,
+          "relative_m": 104,
+          "ground_m": 334.9,
+          "action": "none"
+        },
+        {
+          "number": 4,
+          "lat": 31.1984007,
+          "lon": -98.0711714,
+          "relative_m": 104,
+          "ground_m": 334.7,
+          "action": "none"
+        },
+        {
+          "number": 5,
+          "lat": 31.1989765,
+          "lon": -98.069282,
+          "relative_m": 95,
+          "ground_m": 325.6,
+          "action": "none"
+        },
+        {
+          "number": 6,
+          "lat": 31.1992403,
+          "lon": -98.068416,
+          "relative_m": 96,
+          "ground_m": 326.4,
+          "action": "none"
+        },
+        {
+          "number": 7,
+          "lat": 31.1995042,
+          "lon": -98.06755,
+          "relative_m": 103,
+          "ground_m": 333.1,
+          "action": "none"
+        },
+        {
+          "number": 8,
+          "lat": 31.198725,
+          "lon": -98.0672108,
+          "relative_m": 97,
+          "ground_m": 327.3,
+          "action": "none"
+        },
+        {
+          "number": 9,
+          "lat": 31.1980773,
+          "lon": -98.0693364,
+          "relative_m": 91,
+          "ground_m": 321.7,
+          "action": "none"
+        },
+        {
+          "number": 10,
+          "lat": 31.1970218,
+          "lon": -98.0728003,
+          "relative_m": 101,
+          "ground_m": 331.9,
+          "action": "none"
+        },
+        {
+          "number": 11,
+          "lat": 31.196542,
+          "lon": -98.0743748,
+          "relative_m": 97,
+          "ground_m": 327.1,
+          "action": "none"
+        },
+        {
+          "number": 12,
+          "lat": 31.1952673,
+          "lon": -98.0749597,
+          "relative_m": 98,
+          "ground_m": 328.6,
+          "action": "none"
+        },
+        {
+          "number": 13,
+          "lat": 31.196564,
+          "lon": -98.0754945,
+          "relative_m": 91,
+          "ground_m": 321.2,
+          "action": "none"
+        },
+        {
+          "number": 14,
+          "lat": 31.196617,
+          "lon": -98.0753298,
+          "relative_m": 91,
+          "ground_m": 321.2,
+          "action": "none"
+        },
+        {
+          "number": 15,
+          "lat": 31.1974404,
+          "lon": -98.074766,
+          "relative_m": 91,
+          "ground_m": 321.7,
+          "action": "none"
+        },
+        {
+          "number": 16,
+          "lat": 31.198209,
+          "lon": -98.0751007,
+          "relative_m": 87,
+          "ground_m": 317.6,
+          "action": "none"
+        },
+        {
+          "number": 17,
+          "lat": 31.1994325,
+          "lon": -98.0710856,
+          "relative_m": 107,
+          "ground_m": 337.3,
+          "action": "none"
+        },
+        {
+          "number": 18,
+          "lat": 31.200392,
+          "lon": -98.0679365,
+          "relative_m": 101,
+          "ground_m": 330.9,
+          "action": "none"
+        },
+        {
+          "number": 19,
+          "lat": 31.2012799,
+          "lon": -98.0683231,
+          "relative_m": 105,
+          "ground_m": 335.8,
+          "action": "none"
+        },
+        {
+          "number": 20,
+          "lat": 31.2005123,
+          "lon": -98.0708424,
+          "relative_m": 109,
+          "ground_m": 339.4,
+          "action": "none"
+        },
+        {
+          "number": 21,
+          "lat": 31.1995287,
+          "lon": -98.0740702,
+          "relative_m": 90,
+          "ground_m": 320.2,
+          "action": "none"
+        },
+        {
+          "number": 22,
+          "lat": 31.1990969,
+          "lon": -98.0754873,
+          "relative_m": 89,
+          "ground_m": 319.4,
+          "action": "none"
+        },
+        {
+          "number": 23,
+          "lat": 31.1985668,
+          "lon": -98.0752564,
+          "relative_m": 87,
+          "ground_m": 317.1,
+          "action": "none"
+        },
+        {
+          "number": 24,
+          "lat": 31.1972974,
+          "lon": -98.0761255,
+          "relative_m": 85,
+          "ground_m": 315.5,
+          "action": "none"
+        },
+        {
+          "number": 25,
+          "lat": 31.1984615,
+          "lon": -98.0765901,
+          "relative_m": 88,
+          "ground_m": 318.8,
+          "action": "none"
+        },
+        {
+          "number": 26,
+          "lat": 31.1996931,
+          "lon": -98.0757469,
+          "relative_m": 93,
+          "ground_m": 323.0,
+          "action": "none"
+        },
+        {
+          "number": 27,
+          "lat": 31.1999847,
+          "lon": -98.0758739,
+          "relative_m": 94,
+          "ground_m": 324.1,
+          "action": "none"
+        },
+        {
+          "number": 28,
+          "lat": 31.2007044,
+          "lon": -98.0735121,
+          "relative_m": 93,
+          "ground_m": 323.6,
+          "action": "none"
+        },
+        {
+          "number": 29,
+          "lat": 31.2010403,
+          "lon": -98.0724099,
+          "relative_m": 98,
+          "ground_m": 328.8,
+          "action": "none"
+        },
+        {
+          "number": 30,
+          "lat": 31.2012322,
+          "lon": -98.0717801,
+          "relative_m": 108,
+          "ground_m": 338.3,
+          "action": "none"
+        },
+        {
+          "number": 31,
+          "lat": 31.2015441,
+          "lon": -98.0707566,
+          "relative_m": 111,
+          "ground_m": 341.2,
+          "action": "none"
+        },
+        {
+          "number": 32,
+          "lat": 31.2021678,
+          "lon": -98.0687096,
+          "relative_m": 109,
+          "ground_m": 339.7,
+          "action": "none"
+        },
+        {
+          "number": 33,
+          "lat": 31.202976,
+          "lon": -98.0703947,
+          "relative_m": 110,
+          "ground_m": 340.1,
+          "action": "none"
+        },
+        {
+          "number": 34,
+          "lat": 31.2033977,
+          "lon": -98.0712739,
+          "relative_m": 101,
+          "ground_m": 331.8,
+          "action": "none"
+        },
+        {
+          "number": 35,
+          "lat": 31.2017604,
+          "lon": -98.0766471,
+          "relative_m": 92,
+          "ground_m": 322.8,
+          "action": "none"
+        },
+        {
+          "number": 36,
+          "lat": 31.2008725,
+          "lon": -98.0762605,
+          "relative_m": 96,
+          "ground_m": 326.4,
+          "action": "none"
+        },
+        {
+          "number": 37,
+          "lat": 31.2018839,
+          "lon": -98.0729418,
+          "relative_m": 95,
+          "ground_m": 325.6,
+          "action": "none"
+        },
+        {
+          "number": 38,
+          "lat": 31.2021006,
+          "lon": -98.0722306,
+          "relative_m": 98,
+          "ground_m": 328.5,
+          "action": "none"
+        },
+        {
+          "number": 39,
+          "lat": 31.2022932,
+          "lon": -98.0715985,
+          "relative_m": 107,
+          "ground_m": 337.8,
+          "action": "none"
+        },
+        {
+          "number": 40,
+          "lat": 31.2025099,
+          "lon": -98.0708873,
+          "relative_m": 108,
+          "ground_m": 338.8,
+          "action": "stopRecord"
+        },
+        {
+          "number": 41,
+          "lat": 31.2013727,
+          "lon": -98.0713988,
+          "relative_m": 109,
+          "ground_m": 339.7,
+          "action": "none"
+        },
+        {
+          "number": 42,
+          "lat": 31.1991653,
+          "lon": -98.0723916,
+          "relative_m": 100,
+          "ground_m": 330.4,
+          "action": "none"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "home_lon_lat": [
+        -98.0700882,
+        31.194842
+      ],
+      "home_ground_m": 315.8,
+      "passes": 7,
+      "ideal_level_return_max_agl_m": 120.61,
+      "route_m": 6207,
+      "estimated_minutes": 16.09,
+      "maximum_home_radius_m": 496,
+      "waypoints": [
+        {
+          "number": 1,
+          "lat": 31.194842,
+          "lon": -98.0700882,
+          "relative_m": 100,
+          "ground_m": 315.8,
+          "action": "none"
+        },
+        {
+          "number": 2,
+          "lat": 31.1978409,
+          "lon": -98.0668259,
+          "relative_m": 107,
+          "ground_m": 323.2,
+          "action": "startRecord"
+        },
+        {
+          "number": 3,
+          "lat": 31.1968814,
+          "lon": -98.0699749,
+          "relative_m": 103,
+          "ground_m": 318.8,
+          "action": "none"
+        },
+        {
+          "number": 4,
+          "lat": 31.1956579,
+          "lon": -98.0739898,
+          "relative_m": 114,
+          "ground_m": 329.6,
+          "action": "none"
+        },
+        {
+          "number": 5,
+          "lat": 31.1967954,
+          "lon": -98.0747752,
+          "relative_m": 108,
+          "ground_m": 324.1,
+          "action": "none"
+        },
+        {
+          "number": 6,
+          "lat": 31.1955108,
+          "lon": -98.0742454,
+          "relative_m": 115,
+          "ground_m": 331.1,
+          "action": "none"
+        },
+        {
+          "number": 7,
+          "lat": 31.193212,
+          "lon": -98.0732974,
+          "relative_m": 97,
+          "ground_m": 312.8,
+          "action": "none"
+        },
+        {
+          "number": 8,
+          "lat": 31.1915893,
+          "lon": -98.0726282,
+          "relative_m": 91,
+          "ground_m": 306.4,
+          "action": "none"
+        },
+        {
+          "number": 9,
+          "lat": 31.1921216,
+          "lon": -98.0724501,
+          "relative_m": 91,
+          "ground_m": 306.9,
+          "action": "none"
+        },
+        {
+          "number": 10,
+          "lat": 31.1923135,
+          "lon": -98.0718204,
+          "relative_m": 90,
+          "ground_m": 306.2,
+          "action": "none"
+        },
+        {
+          "number": 11,
+          "lat": 31.193393,
+          "lon": -98.0682779,
+          "relative_m": 118,
+          "ground_m": 333.8,
+          "action": "none"
+        },
+        {
+          "number": 12,
+          "lat": 31.1943044,
+          "lon": -98.0652864,
+          "relative_m": 118,
+          "ground_m": 333.7,
+          "action": "none"
+        },
+        {
+          "number": 13,
+          "lat": 31.1951886,
+          "lon": -98.0656713,
+          "relative_m": 120,
+          "ground_m": 335.8,
+          "action": "none"
+        },
+        {
+          "number": 14,
+          "lat": 31.1940852,
+          "lon": -98.0692926,
+          "relative_m": 107,
+          "ground_m": 323.2,
+          "action": "none"
+        },
+        {
+          "number": 15,
+          "lat": 31.1931976,
+          "lon": -98.0722053,
+          "relative_m": 92,
+          "ground_m": 307.3,
+          "action": "none"
+        },
+        {
+          "number": 16,
+          "lat": 31.1930057,
+          "lon": -98.072835,
+          "relative_m": 95,
+          "ground_m": 310.5,
+          "action": "none"
+        },
+        {
+          "number": 17,
+          "lat": 31.1913773,
+          "lon": -98.0733555,
+          "relative_m": 92,
+          "ground_m": 307.5,
+          "action": "none"
+        },
+        {
+          "number": 18,
+          "lat": 31.1952673,
+          "lon": -98.0749597,
+          "relative_m": 113,
+          "ground_m": 328.6,
+          "action": "none"
+        },
+        {
+          "number": 19,
+          "lat": 31.1947738,
+          "lon": -98.0736049,
+          "relative_m": 108,
+          "ground_m": 323.9,
+          "action": "none"
+        },
+        {
+          "number": 20,
+          "lat": 31.1953976,
+          "lon": -98.0715581,
+          "relative_m": 98,
+          "ground_m": 313.6,
+          "action": "none"
+        },
+        {
+          "number": 21,
+          "lat": 31.1969568,
+          "lon": -98.066441,
+          "relative_m": 105,
+          "ground_m": 321.1,
+          "action": "none"
+        },
+        {
+          "number": 22,
+          "lat": 31.1960727,
+          "lon": -98.0660562,
+          "relative_m": 112,
+          "ground_m": 327.5,
+          "action": "none"
+        },
+        {
+          "number": 23,
+          "lat": 31.1942496,
+          "lon": -98.0720391,
+          "relative_m": 93,
+          "ground_m": 309.3,
+          "action": "none"
+        },
+        {
+          "number": 24,
+          "lat": 31.1938897,
+          "lon": -98.07322,
+          "relative_m": 100,
+          "ground_m": 316.1,
+          "action": "stopRecord"
+        },
+        {
+          "number": 25,
+          "lat": 31.1942469,
+          "lon": -98.0720456,
+          "relative_m": 93,
+          "ground_m": 309.3,
+          "action": "none"
+        },
+        {
+          "number": 26,
+          "lat": 31.194842,
+          "lon": -98.0700882,
+          "relative_m": 100,
+          "ground_m": 315.8,
+          "action": "none"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "home_lon_lat": [
+        -98.0661989,
+        31.2043036
+      ],
+      "home_ground_m": 340.9,
+      "passes": 7,
+      "ideal_level_return_max_agl_m": 117.44,
+      "route_m": 5035,
+      "estimated_minutes": 13.92,
+      "maximum_home_radius_m": 494,
+      "waypoints": [
+        {
+          "number": 1,
+          "lat": 31.2043036,
+          "lon": -98.0661989,
+          "relative_m": 100,
+          "ground_m": 340.9,
+          "action": "none"
+        },
+        {
+          "number": 2,
+          "lat": 31.2032654,
+          "lon": -98.0645117,
+          "relative_m": 96,
+          "ground_m": 336.4,
+          "action": "none"
+        },
+        {
+          "number": 3,
+          "lat": 31.2021026,
+          "lon": -98.0626222,
+          "relative_m": 101,
+          "ground_m": 341.5,
+          "action": "startRecord"
+        },
+        {
+          "number": 4,
+          "lat": 31.2012878,
+          "lon": -98.065297,
+          "relative_m": 88,
+          "ground_m": 328.9,
+          "action": "none"
+        },
+        {
+          "number": 5,
+          "lat": 31.2008084,
+          "lon": -98.0668704,
+          "relative_m": 96,
+          "ground_m": 337.2,
+          "action": "none"
+        },
+        {
+          "number": 6,
+          "lat": 31.2004729,
+          "lon": -98.0679717,
+          "relative_m": 90,
+          "ground_m": 331.2,
+          "action": "none"
+        },
+        {
+          "number": 7,
+          "lat": 31.2013434,
+          "lon": -98.0683507,
+          "relative_m": 95,
+          "ground_m": 336.2,
+          "action": "none"
+        },
+        {
+          "number": 8,
+          "lat": 31.2017737,
+          "lon": -98.0669383,
+          "relative_m": 98,
+          "ground_m": 339.3,
+          "action": "none"
+        },
+        {
+          "number": 9,
+          "lat": 31.202467,
+          "lon": -98.0646628,
+          "relative_m": 91,
+          "ground_m": 331.9,
+          "action": "none"
+        },
+        {
+          "number": 10,
+          "lat": 31.2035188,
+          "lon": -98.0612102,
+          "relative_m": 113,
+          "ground_m": 353.8,
+          "action": "none"
+        },
+        {
+          "number": 11,
+          "lat": 31.2043905,
+          "lon": -98.0615851,
+          "relative_m": 112,
+          "ground_m": 352.9,
+          "action": "none"
+        },
+        {
+          "number": 12,
+          "lat": 31.2033621,
+          "lon": -98.0649612,
+          "relative_m": 95,
+          "ground_m": 336.1,
+          "action": "none"
+        },
+        {
+          "number": 13,
+          "lat": 31.2022139,
+          "lon": -98.0687297,
+          "relative_m": 99,
+          "ground_m": 340.2,
+          "action": "none"
+        },
+        {
+          "number": 14,
+          "lat": 31.2030556,
+          "lon": -98.0690962,
+          "relative_m": 101,
+          "ground_m": 342.1,
+          "action": "none"
+        },
+        {
+          "number": 15,
+          "lat": 31.2025099,
+          "lon": -98.0708873,
+          "relative_m": 98,
+          "ground_m": 338.8,
+          "action": "none"
+        },
+        {
+          "number": 16,
+          "lat": 31.2033977,
+          "lon": -98.0712739,
+          "relative_m": 91,
+          "ground_m": 331.8,
+          "action": "none"
+        },
+        {
+          "number": 17,
+          "lat": 31.2039435,
+          "lon": -98.0694828,
+          "relative_m": 100,
+          "ground_m": 341.1,
+          "action": "none"
+        },
+        {
+          "number": 18,
+          "lat": 31.203955,
+          "lon": -98.0694878,
+          "relative_m": 100,
+          "ground_m": 341.1,
+          "action": "none"
+        },
+        {
+          "number": 19,
+          "lat": 31.2045537,
+          "lon": -98.0675228,
+          "relative_m": 110,
+          "ground_m": 350.5,
+          "action": "none"
+        },
+        {
+          "number": 20,
+          "lat": 31.2053679,
+          "lon": -98.0648503,
+          "relative_m": 99,
+          "ground_m": 340.3,
+          "action": "none"
+        },
+        {
+          "number": 21,
+          "lat": 31.2061341,
+          "lon": -98.062335,
+          "relative_m": 115,
+          "ground_m": 355.6,
+          "action": "none"
+        },
+        {
+          "number": 22,
+          "lat": 31.2052623,
+          "lon": -98.0619601,
+          "relative_m": 113,
+          "ground_m": 353.6,
+          "action": "none"
+        },
+        {
+          "number": 23,
+          "lat": 31.2041615,
+          "lon": -98.0655737,
+          "relative_m": 96,
+          "ground_m": 337.4,
+          "action": "none"
+        },
+        {
+          "number": 24,
+          "lat": 31.2035392,
+          "lon": -98.0676162,
+          "relative_m": 106,
+          "ground_m": 346.5,
+          "action": "none"
+        },
+        {
+          "number": 25,
+          "lat": 31.2030845,
+          "lon": -98.0691088,
+          "relative_m": 101,
+          "ground_m": 342.0,
+          "action": "stopRecord"
+        },
+        {
+          "number": 26,
+          "lat": 31.2037097,
+          "lon": -98.0676165,
+          "relative_m": 108,
+          "ground_m": 348.7,
+          "action": "none"
+        },
+        {
+          "number": 27,
+          "lat": 31.2043036,
+          "lon": -98.0661989,
+          "relative_m": 100,
+          "ground_m": 340.9,
+          "action": "none"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "home_lon_lat": [
+        -98.0628746,
+        31.1985555
+      ],
+      "home_ground_m": 341.8,
+      "passes": 9,
+      "ideal_level_return_max_agl_m": 110.49,
+      "route_m": 6725,
+      "estimated_minutes": 17.59,
+      "maximum_home_radius_m": 493,
+      "waypoints": [
+        {
+          "number": 1,
+          "lat": 31.1985555,
+          "lon": -98.0628746,
+          "relative_m": 100,
+          "ground_m": 341.8,
+          "action": "none"
+        },
+        {
+          "number": 2,
+          "lat": 31.2003961,
+          "lon": -98.0635824,
+          "relative_m": 91,
+          "ground_m": 333.2,
+          "action": "startRecord"
+        },
+        {
+          "number": 3,
+          "lat": 31.1981149,
+          "lon": -98.0628954,
+          "relative_m": 100,
+          "ground_m": 342.0,
+          "action": "none"
+        },
+        {
+          "number": 4,
+          "lat": 31.1961795,
+          "lon": -98.0623124,
+          "relative_m": 98,
+          "ground_m": 339.6,
+          "action": "none"
+        },
+        {
+          "number": 5,
+          "lat": 31.1949352,
+          "lon": -98.0619377,
+          "relative_m": 91,
+          "ground_m": 332.4,
+          "action": "none"
+        },
+        {
+          "number": 6,
+          "lat": 31.1945887,
+          "lon": -98.0630307,
+          "relative_m": 94,
+          "ground_m": 335.8,
+          "action": "none"
+        },
+        {
+          "number": 7,
+          "lat": 31.1956247,
+          "lon": -98.0633428,
+          "relative_m": 99,
+          "ground_m": 340.5,
+          "action": "none"
+        },
+        {
+          "number": 8,
+          "lat": 31.1974895,
+          "lon": -98.0639044,
+          "relative_m": 98,
+          "ground_m": 340.2,
+          "action": "none"
+        },
+        {
+          "number": 9,
+          "lat": 31.2000449,
+          "lon": -98.0646741,
+          "relative_m": 85,
+          "ground_m": 327.0,
+          "action": "none"
+        },
+        {
+          "number": 10,
+          "lat": 31.1996938,
+          "lon": -98.0657657,
+          "relative_m": 86,
+          "ground_m": 327.7,
+          "action": "none"
+        },
+        {
+          "number": 11,
+          "lat": 31.1985207,
+          "lon": -98.0654124,
+          "relative_m": 82,
+          "ground_m": 324.0,
+          "action": "none"
+        },
+        {
+          "number": 12,
+          "lat": 31.1954843,
+          "lon": -98.0644979,
+          "relative_m": 95,
+          "ground_m": 337.0,
+          "action": "none"
+        },
+        {
+          "number": 13,
+          "lat": 31.1942422,
+          "lon": -98.0641237,
+          "relative_m": 93,
+          "ground_m": 334.9,
+          "action": "none"
+        },
+        {
+          "number": 14,
+          "lat": 31.194703,
+          "lon": -98.0654599,
+          "relative_m": 94,
+          "ground_m": 336.2,
+          "action": "none"
+        },
+        {
+          "number": 15,
+          "lat": 31.1973344,
+          "lon": -98.0662525,
+          "relative_m": 79,
+          "ground_m": 321.0,
+          "action": "none"
+        },
+        {
+          "number": 16,
+          "lat": 31.1993426,
+          "lon": -98.0668574,
+          "relative_m": 89,
+          "ground_m": 330.8,
+          "action": "none"
+        },
+        {
+          "number": 17,
+          "lat": 31.1996023,
+          "lon": -98.0675927,
+          "relative_m": 92,
+          "ground_m": 333.5,
+          "action": "none"
+        },
+        {
+          "number": 18,
+          "lat": 31.1999157,
+          "lon": -98.0665643,
+          "relative_m": 93,
+          "ground_m": 334.7,
+          "action": "none"
+        },
+        {
+          "number": 19,
+          "lat": 31.2003495,
+          "lon": -98.0651404,
+          "relative_m": 84,
+          "ground_m": 326.1,
+          "action": "none"
+        },
+        {
+          "number": 20,
+          "lat": 31.2017714,
+          "lon": -98.0604728,
+          "relative_m": 109,
+          "ground_m": 351.0,
+          "action": "none"
+        },
+        {
+          "number": 21,
+          "lat": 31.2011884,
+          "lon": -98.0602287,
+          "relative_m": 108,
+          "ground_m": 349.5,
+          "action": "none"
+        },
+        {
+          "number": 22,
+          "lat": 31.1995907,
+          "lon": -98.0597475,
+          "relative_m": 97,
+          "ground_m": 339.1,
+          "action": "none"
+        },
+        {
+          "number": 23,
+          "lat": 31.1968119,
+          "lon": -98.0589108,
+          "relative_m": 92,
+          "ground_m": 333.7,
+          "action": "none"
+        },
+        {
+          "number": 24,
+          "lat": 31.1959783,
+          "lon": -98.0586597,
+          "relative_m": 85,
+          "ground_m": 326.9,
+          "action": "none"
+        },
+        {
+          "number": 25,
+          "lat": 31.1956292,
+          "lon": -98.059752,
+          "relative_m": 84,
+          "ground_m": 325.4,
+          "action": "none"
+        },
+        {
+          "number": 26,
+          "lat": 31.2001291,
+          "lon": -98.0611071,
+          "relative_m": 105,
+          "ground_m": 347.1,
+          "action": "none"
+        },
+        {
+          "number": 27,
+          "lat": 31.2010983,
+          "lon": -98.061399,
+          "relative_m": 105,
+          "ground_m": 346.5,
+          "action": "none"
+        },
+        {
+          "number": 28,
+          "lat": 31.2026458,
+          "lon": -98.060839,
+          "relative_m": 109,
+          "ground_m": 350.4,
+          "action": "none"
+        },
+        {
+          "number": 29,
+          "lat": 31.2021026,
+          "lon": -98.0626222,
+          "relative_m": 100,
+          "ground_m": 341.5,
+          "action": "none"
+        },
+        {
+          "number": 30,
+          "lat": 31.2007472,
+          "lon": -98.0624907,
+          "relative_m": 97,
+          "ground_m": 338.8,
+          "action": "none"
+        },
+        {
+          "number": 31,
+          "lat": 31.1990176,
+          "lon": -98.0619698,
+          "relative_m": 103,
+          "ground_m": 345.2,
+          "action": "none"
+        },
+        {
+          "number": 32,
+          "lat": 31.1952817,
+          "lon": -98.0608447,
+          "relative_m": 84,
+          "ground_m": 326.3,
+          "action": "stopRecord"
+        },
+        {
+          "number": 33,
+          "lat": 31.1960372,
+          "lon": -98.0613131,
+          "relative_m": 92,
+          "ground_m": 334.1,
+          "action": "none"
+        },
+        {
+          "number": 34,
+          "lat": 31.1985555,
+          "lon": -98.0628746,
+          "relative_m": 100,
+          "ground_m": 341.8,
+          "action": "none"
+        }
+      ]
     }
   ]
 }
